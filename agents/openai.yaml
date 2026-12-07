@@ -1,0 +1,4 @@
+interface:
+  display_name: "Contemporary Gongbi Editorial Illustration"
+  short_description: "Refined gongbi imagery with clear visual metaphors"
+  default_prompt: "Use $gongbi-editorial-illustration to turn this essay's central idea into a refined contemporary gongbi editorial illustration."
